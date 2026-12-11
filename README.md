@@ -9,5 +9,3 @@ Akses setelah server lokal aktif:
 - Website: http://127.0.0.1:8000
 - Admin Filament: http://127.0.0.1:8000/admin
 - Scanner RPC: http://127.0.0.1:8000/rpc/scan (perlu login Admin/Petugas)
-
-Jangan masukkan kredensial produksi ke lingkungan lokal dan jangan komit berkas `.env`.

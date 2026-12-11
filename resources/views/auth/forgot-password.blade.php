@@ -1,0 +1,3 @@
+@extends('layouts.app')
+@section('title', 'Pulihkan kata sandi — PBRC')
+@section('content')<main class="page"><div class="auth-panel"><span class="eyebrow">PEMULIHAN AKUN</span><h1>Pulihkan aksesmu.</h1><p class="muted">Kami akan mengirim tautan jika alamat email terdaftar.</p><form method="POST" action="{{ route('password.email') }}">@csrf<label>Email<input name="email" type="email" required autocomplete="email" value="{{ old('email') }}"></label><button class="button lime">Kirim tautan</button></form><div class="auth-links"><a href="{{ route('login') }}">Kembali masuk</a></div></div></main>@endsection
